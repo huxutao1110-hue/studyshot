@@ -1,0 +1,8 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.19
+sqlalchemy==2.0.36
+passlib[bcrypt]==1.7.4
+pyjwt==2.10.1
+python-dotenv==1.0.1
+openai==1.59.6

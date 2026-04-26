@@ -1,0 +1,29 @@
+# Secrets and runtime data
+backend/.env
+backend/studyshot.sqlite3
+backend/shared_settings.json
+backend/uploads/
+desktop/desktop_config.json
+desktop/shot_*.png
+studyshot.sqlite3
+logs/
+*.log
+
+# Local virtual environments are created outside the project by scripts/ensure_venv.bat.
+.venv/
+backend/.venv/
+desktop/.venv/
+
+# Build output
+build/
+build_exe/
+dist/
+*.spec.bak
+
+# Python / editor cache
+__pycache__/
+*.py[cod]
+.idea/
+
+# Historical patch archive
+archive/

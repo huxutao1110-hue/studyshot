@@ -1,0 +1,61 @@
+StudyShot Non-Commercial Source License
+Version 1.0
+
+Copyright (c) 2026 StudyShot project owner.
+All rights reserved except as expressly granted below.
+
+1. Permission
+
+You may use, copy, read, study, modify, and redistribute this project's original source code
+and project files only for personal, educational, research, evaluation, and other non-commercial
+purposes.
+
+2. Non-Commercial Restriction
+
+You may not use this project, any modified version, or any substantial part of it for commercial
+purposes without prior written permission from the copyright holder.
+
+Commercial purposes include, but are not limited to:
+
+- selling, renting, licensing, sublicensing, or otherwise charging for this software;
+- distributing paid builds, installers, packaged versions, or derivative products;
+- providing paid services, paid tutoring, paid automation, SaaS, hosted services, or paid API
+  access based on this software;
+- integrating this software into a commercial product, internal business production workflow,
+  paid course, paid toolchain, or monetized platform;
+- using this software for advertising, traffic monetization, lead generation, or other revenue
+  generating activities.
+
+3. Redistribution Requirements
+
+If you redistribute this project or a modified version for permitted non-commercial purposes,
+you must:
+
+- keep this license file and the copyright notice;
+- clearly state that commercial use is prohibited;
+- clearly mark any modifications you made;
+- not imply that your version is officially endorsed by the original author.
+
+4. API Keys and Third-Party Services
+
+This project may call third-party model providers and services. You are responsible for your own
+API keys, provider accounts, usage fees, and compliance with those providers' terms.
+
+5. Third-Party Components
+
+This license applies only to the original StudyShot project code, documentation, scripts, and
+assets created for this project. Third-party libraries, models, APIs, SDKs, trademarks, and other
+external materials are governed by their own licenses and terms.
+
+6. No Warranty
+
+This software is provided "as is", without warranty of any kind, express or implied, including
+but not limited to warranties of merchantability, fitness for a particular purpose, and
+non-infringement. The copyright holder is not liable for any claim, damage, data loss, fee,
+account issue, API charge, or other liability arising from use of this software.
+
+7. Commercial Permission
+
+Commercial use requires explicit written permission from the copyright holder. To request
+permission, contact the project owner through the official repository contact channel.
+

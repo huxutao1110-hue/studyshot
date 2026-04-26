@@ -1,0 +1,32 @@
+# ===== StudyShot 多模型配置示例 =====
+# 把需要的 Key 填到 D:\studyshot_app\backend\.env 里，改完后重启后端。
+
+# 通义千问 / DashScope：qwen_vl 和各种 text-only 模型的 OCR 步骤都需要它
+DASHSCOPE_API_KEY=你的DashScopeKey
+DASHSCOPE_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
+QWEN_VL_MODEL=qwen3-vl-plus
+QWEN_OCR_MODEL=qwen-vl-ocr
+
+# DeepSeek
+DEEPSEEK_API_KEY=你的DeepSeekKey
+DEEPSEEK_BASE_URL=https://api.deepseek.com
+DEEPSEEK_MODEL=deepseek-chat
+DEEPSEEK_CHAT_MODEL=deepseek-chat
+DEEPSEEK_REASONER_MODEL=deepseek-reasoner
+DEEPSEEK_V4_PRO_MODEL=deepseek-v4-pro
+DEEPSEEK_V4_FLASH_MODEL=deepseek-v4-flash
+
+# 豆包 / 火山方舟 Ark
+# 通用方舟 OpenAI 兼容地址一般可用：https://ark.cn-beijing.volces.com/api/v3
+# 如果你用的是 Coding Plan，请按火山方舟控制台说明改成对应 base_url。
+ARK_API_KEY=你的火山方舟Key
+ARK_BASE_URL=https://ark.cn-beijing.volces.com/api/v3
+# 注意：豆包模型名/endpoint ID 以你火山方舟控制台开通的为准；下面只是占位示例。
+DOUBAO_VISION_MODEL=请改成你的豆包视觉模型或endpoint-id
+DOUBAO_TEXT_MODEL=请改成你的豆包文本模型或endpoint-id
+DOUBAO_CODE_MODEL=请改成你的豆包Code模型或endpoint-id
+
+# 自定义 OpenAI-Compatible 视觉模型
+CUSTOM_API_KEY=你的自定义Key
+CUSTOM_BASE_URL=https://example.com/v1
+CUSTOM_VISION_MODEL=你的视觉模型名
